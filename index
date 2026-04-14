@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorem Ipsum</title>
+    <style>
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+    <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    <p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra.</p>
+    <p>Eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.</p>
+    <p>Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Etiam tempor.</p>
+    <p>Ut ullamcorper, ligula eu tempor congue, eros est euismod turpis, id tincidunt sapien risus a quam.</p>
+    <p>Maecenas fermentum consequat mi. Donec fermentum. Pellentesque malesuada nulla a mi.</p>
+    <p>Duis sapien sem, aliquet nec, commodo eget, consequat quis, neque.</p>
+    <p>Aliquam faucibus, elit ut dictum aliquet, felis nisl adipiscing sapien, sed malesuada diam lacus eget erat.</p>
+    <p>Cras mollis scelerisque nunc. Nullam arcu. Aliquam consequat.</p>
+    <p>Curabitur augue lorem, dapibus quis, laoreet et, pretium ac, nisi.</p>
+    <p>Aenean magna nisl, mollis quis, molestie eu, feugiat in, orci.</p>
+    <p>In hac habitasse platea dictumst. Fusce convallis, mauris imperdiet gravida bibendum.</p>
+    <p>Nulla facilisi. Pellentesque eget lectus. Proin eu metus.</p>
+    <p>Sed porttitor, lectus in pulvinar ullamcorper, urna elit tincidunt purus, vel porttitor sapien ipsum nec quam.</p>
+    <p>Sed suscipit, ligula at fringilla vulputate, urna massa fermentum lorem, at facilisis ligula nulla nec lorem.</p>
+    <p>Praesent fermentum tempor tellus. Nullam tempus. Mauris ac felis vel velit tristique imperdiet.</p>
+    <p>Donec at pede. Etiam vel neque nec dui dignissim bibendum <a href="https://play.google.com/store/apps/details?id=com.Beauchamp.Messenger.external">quis</a></p>
+</body>
+</html>
